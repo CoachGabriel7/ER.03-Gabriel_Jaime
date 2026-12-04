@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="20dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/tvTitulo"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Healthy Tracker"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="8dp" />
+
+        <TextView
+            android:id="@+id/tvSaludo"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Hola, bienvenido"
+            android:textSize="16sp"
+            android:layout_marginBottom="16dp" />
+
+        <EditText
+            android:id="@+id/etNombre"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Escribe tu nombre"
+            android:inputType="textPersonName"
+            android:singleLine="true" />
+
+        <Button
+            android:id="@+id/btnGuardarNombre"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Guardar nombre"
+            android:layout_marginBottom="16dp" />
+
+        <ImageView
+            android:id="@+id/ivMotivacion"
+            android:layout_width="80dp"
+            android:layout_height="80dp"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginBottom="12dp"
+            android:contentDescription="Icono de motivacion" />
+
+        <TextView
+            android:id="@+id/tvPasos"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Pasos hoy: 0"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:layout_marginBottom="8dp" />
+
+        <Button
+            android:id="@+id/btnPruebaPasos"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_horizontal"
+            android:text="Agregar 100 pasos (prueba)"
+            android:layout_marginBottom="20dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Habitos diarios:"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="8dp" />
+
+        <CheckBox
+            android:id="@+id/cbAgua"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Tomar 2 litros de agua" />
+
+        <CheckBox
+            android:id="@+id/cbEjercicio"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Hacer 30 min de ejercicio" />
+
+        <CheckBox
+            android:id="@+id/cbDescanso"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Dormir al menos 7 horas" />
+
+        <CheckBox
+            android:id="@+id/cbAlimentacion"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Comer frutas y verduras" />
+
+        <Button
+            android:id="@+id/btnGuardar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Guardar registro de hoy"
+            android:layout_marginTop="20dp" />
+
+    </LinearLayout>
+</ScrollView>
