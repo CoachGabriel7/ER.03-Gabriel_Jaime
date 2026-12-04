@@ -2,6 +2,7 @@ package com.utp.healthytracker.data
 
 import androidx.room.ColumnInfo
 import androidx.room.Entity
+import androidx.room.Index
 import androidx.room.PrimaryKey
 
 // Tabla para guardar los datos basicos del usuario
@@ -22,7 +23,10 @@ data class Habito(
 )
 
 // Tabla para el registro de cada dia
-@Entity(tableName = "registros_diarios")
+@Entity(
+    tableName = "registros_diarios",
+    indices = [Index(value = ["fecha"], unique = true)]
+)
 data class RegistroDiario(
     @PrimaryKey(autoGenerate = true) val id: Int = 0,
     val fecha: String,

@@ -2,6 +2,7 @@ package com.utp.healthytracker.data
 
 import androidx.room.Dao
 import androidx.room.Insert
+import androidx.room.OnConflictStrategy
 import androidx.room.Query
 import androidx.room.Update
 
@@ -22,11 +23,8 @@ interface HabitoDao {
 
 @Dao
 interface RegistroDao {
-    @Insert
-    suspend fun insertar(registro: RegistroDiario)
-
-    @Update
-    suspend fun actualizar(registro: RegistroDiario)
+    @Insert(onConflict = OnConflictStrategy.REPLACE)
+    suspend fun guardar(registro: RegistroDiario)
 
     @Query("SELECT * FROM registros_diarios WHERE fecha = :fecha ORDER BY id DESC LIMIT 1")
     suspend fun obtenerPorFecha(fecha: String): RegistroDiario?

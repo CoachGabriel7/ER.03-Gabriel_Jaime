@@ -6,7 +6,7 @@ plugins {
 
 android {
     namespace = "com.utp.healthytracker"
-    compileSdk = 34
+    compileSdk = 36
 
     defaultConfig {
         applicationId = "com.utp.healthytracker"
@@ -38,7 +38,7 @@ dependencies {
     implementation("androidx.constraintlayout:constraintlayout:2.1.4")
 
     // Room para guardar datos local
-    val roomVersion = "2.6.1"
+    val roomVersion = "2.7.2"
     implementation("androidx.room:room-runtime:$roomVersion")
     implementation("androidx.room:room-ktx:$roomVersion")
     ksp("androidx.room:room-compiler:$roomVersion")
@@ -51,4 +51,8 @@ dependencies {
 
     // Security crypto para cifrar datos del usuario
     implementation("androidx.security:security-crypto:1.1.0-alpha06")
+
+    // SQLCipher cifra la base local de Room
+    implementation("net.zetetic:sqlcipher-android:4.21.0@aar")
+    implementation("androidx.sqlite:sqlite:2.7.0")
 }
